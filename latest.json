@@ -1,0 +1,7 @@
+{
+  "latest_version": "1.0.0",
+  "release_page": "https://github.com/iwanb76/MJOP/releases/latest",
+  "notes": "Eerste releasevoorbereiding voor MJOP.",
+  "windows_asset": "MJOP_Beheer_Setup.exe",
+  "macos_asset": "MJOPMac.dmg"
+}
