@@ -1,7 +1,7 @@
 {
-  "latest_version": "1.0.0",
+  "latest_version": "1.0.2",
   "release_page": "https://github.com/iwanb76/MJOP/releases/latest",
-  "notes": "Eerste releasevoorbereiding voor MJOP.",
+  "notes": "Patchrelease: Windows-start toont het appvenster weer zonder blijvend terminalvenster.",
   "windows_asset": "MJOP_Beheer_Setup.exe",
   "macos_asset": "MJOPMac.dmg"
 }
